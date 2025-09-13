@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contacto — Ayrton Esteban San Martín</title>
+  <meta name="description" content="Contacto: enviame un mensaje si querés consultarme sobre proyectos o prácticas." />
+  <link rel="stylesheet" href="../CSS/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inconsolata&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="Inicio — Ayrton San Martín">
+        <img src="../Image/ayrton.png" onerror="this.style.display='none'" alt="Logo Ayrton" class="logo" />
+        <span class="name">Ayrton Esteban San Martín</span>
+      </a>
+      <input id="nav-toggle" type="checkbox" class="nav-toggle" aria-hidden="true" />
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true"><span></span></label>
+      <nav class="main-nav" role="navigation" aria-label="Menú principal">
+        <ul>
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="formacion.html">Formación</a></li>
+          <li><a href="experiencia.html">Experiencia</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>Contacto</h1>
+      <form action="mailto:ayrtonesteban170798@gmail.com" method="post" enctype="text/plain" novalidate>
+        <label for="nombre">Nombre</label>
+        <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required />
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="tu@ejemplo.com" required />
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="6" placeholder="Escribe tu mensaje..." required></textarea>
+
+        <button class="btn" type="submit">Enviar mensaje</button>
+      </form>
+
+      <p style="margin-top:12px;color:#6b7280">Correo: <a href="mailto:ayrtonesteban170798@gmail.com">ayrtonesteban170798@gmail.com</a><br/>Teléfono: +54 3751 573313</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Ayrton Esteban San Martín</p>
+    </div>
+  </footer>
+
+  <script src="../JS/script.js"></script>
+</body>
+</html>

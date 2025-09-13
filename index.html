@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ayrton Esteban San Martín — Inicio</title>
+  <meta name="description" content="Portfolio de Ayrton Esteban San Martín — Desarrollo Web, formación y proyectos." />
+  <link rel="canonical" href="https://TU-DOMINIO-EJEMPLO.com/" />
+  <meta property="og:title" content="Portfolio — Ayrton Esteban San Martín" />
+  <meta property="og:description" content="Portafolio de proyectos y habilidades en desarrollo web." />
+  <link rel="stylesheet" href="./CSS/style.css" />
+  <link rel="icon" href="./Image/ayrton.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Inconsolata&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Inicio — Ayrton San Martín">
+        <img src="./Image/ayrton.png" onerror="this.style.display='none'" alt="Logo Ayrton" class="logo" />
+        <span class="name">Ayrton Esteban San Martín</span>
+      </a>
+
+      <input id="nav-toggle" type="checkbox" class="nav-toggle" aria-hidden="true" />
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true"><span></span></label>
+
+      <nav class="main-nav" role="navigation" aria-label="Menú principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="./HTML/formacion.html">Formación</a></li>
+          <li><a href="./HTML/experiencia.html">Experiencia</a></li>
+          <li><a href="./HTML/portfolio.html">Portfolio</a></li>
+          <li><a href="./HTML/contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero card">
+      <picture>
+        <source srcset="./Image/foto-de-perfil.webp" type="image/webp" />
+        <img src="./image/foto-de-perfil.jpeg" alt="Foto de perfil de Ayrton Esteban San Martín" class="foto-de-perfil" loading="lazy" />
+      </picture>
+
+      <div class="hero-text">
+        <h1>Hola — Soy Ayrton</h1>
+        <p>Soy estudiante con interés en el desarrollo web y la tecnología. Me considero responsable, curioso y con muchas ganas de seguir aprendiendo.</p>
+
+        <div class="hero-cta">
+          <a class="btn" href="./HTML/portfolio.html">Ver Portfolio</a>
+          <a class="btn ghost" href="./HTML/contacto.html">Contactarme</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="features grid-3">
+      <article class="card">
+        <h3>Formación</h3>
+        <p>Secundario completo - Escuela Provincial de Comercio N°19 (2016). Curso de Desarrollo Web - Coderhouse (2025). Actualmente estudiando Programación e Innovación Tecnológica.</p>
+      </article>
+
+      <article class="card">
+        <h3>Experiencia</h3>
+        <p>Administrativo en Taller de Autos (2022) y en la Municipalidad de Posadas (2022-2025).</p>
+      </article>
+
+      <article class="card">
+        <h3>Habilidades</h3>
+        <p>HTML &amp; CSS, diseño básico UI, edición de video, y herramientas de diseño como Canva.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Ayrton Esteban San Martín</p>
+      <p><a href="mailto:ayrtonesteban170798@gmail.com">ayrtonesteban170798@gmail.com</a> — Tel: +54 3751 573313</p>
+    </div>
+  </footer>
+
+  <script src="./JS/script.js"></script>
+</body>
+</html>

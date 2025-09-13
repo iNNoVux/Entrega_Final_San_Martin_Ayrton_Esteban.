@@ -1,0 +1,10 @@
+.btn{ @extend %button-style; }
+%button-style{
+  display:inline-block;
+}
+a:focus, button:focus, input:focus, textarea:focus{
+  outline:3px solid rgba(0,102,204,0.2);outline-offset:2px;
+}
+form input, form textarea {
+  width:100%; padding:8px; margin:8px 0; border-radius:6px; border:1px solid #ddd;
+}
